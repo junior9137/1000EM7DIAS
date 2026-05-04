@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Progeto Mario</title>
+</head>
+
+<body>
+    <div class="cabeçalho">
+        <img src="./img/logo-header.png" alt="cabeçalho-logo">
+        <a>Home</a>
+        <a>Fale Conosco</a>
+        <a>Nossos Serviços</a>
+    </div>
+
+    <div class="caixa-main" />
+    <div class="esquerdo">
+        <img src="./img/logo.png" alt="foto-do-logo" class="logo" />
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex sint</p>
+        <p>
+            repudiandae ut. Dolore natus ea sequi rerum rem distinctio vel,
+            voluptatibus doloribus voluptatem error nihil velit asperiores saepe
+            facere corporis!
+        </p>
+
+        <button onclick="mostrarForm()">Entre em contato</button>
+    </div>
+
+    <div class="direita">
+        <img src="./img/mario.png" alt="imagem-mario-luigi" class="mario" />
+    </div>
+
+    <div class="caixa-link" />
+    <a href="https://wa.me/+5528999229352?text=ola%2C%20teste%20do%20site" class="watzap" />
+    <img src="./img/whatsapp.png" alt="watzap">
+    </a>
+    </div>
+    </div>
+
+    <div class="caixa-video">
+        <video src="./video/Vídeo sem título ‐ Feito com o Clipchamp (2).mp4" autoplay loop muted />
+        </video>
+        <div class="mascara-video"></div>
+    </div>
+
+    <form class="formulario" action="https://formcarry.com/s/bBwZOGf41Ol" method="POST" enctype="multipart/form-data">
+        <input placeholder="Seu nome" type="text" name="nome" />
+        <input placeholder="Seu email" type="email" name="email" />
+        <textarea placeholder="digite seu problema aqui" name="problema"></textarea>
+        <button type="submit">Pedir orçamento</button>
+    </form>
+    <div class="mascara-formulario" onclick="esconderForm()"></div>
+
+</body>
+
+<script src="./script.js"></script>
+
+</html>
